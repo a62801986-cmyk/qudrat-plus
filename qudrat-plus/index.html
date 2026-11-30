@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="قدرات بلس - اختبارات تدريبية للقدرات العامة، القسم الكمي واللفظي.">
+<meta name="theme-color" content="#0b1220">
+<title>قدرات بلس | اختبر قدراتك</title>
+<style>
+:root{--bg:#080e19;--panel:#111c2e;--panel2:#17243a;--line:#263650;--text:#f4f7fb;--muted:#9aabc2;--blue:#5b9cff;--cyan:#56d6d0;--green:#38c98b;--red:#ff6d7a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#142746 0,#080e19 52%);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+.wrap{max-width:1000px;margin:auto;padding:24px 18px 50px}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:55px}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--blue)}.tag{font-size:12px;color:#a9c8f5;border:1px solid #34527b;padding:8px 12px;border-radius:30px;background:#14243a}
+.hero{text-align:center;margin:0 auto 35px;max-width:700px}.eyebrow{color:var(--cyan);font-size:13px;font-weight:bold;letter-spacing:1px}.hero h1{font-size:clamp(32px,6vw,54px);margin:14px 0;line-height:1.25}.hero h1 em{font-style:normal;color:var(--blue)}.hero p{color:var(--muted);line-height:1.9;margin:0}
+.panel{background:linear-gradient(145deg,#142137,#0f1929);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 18px 55px #0005}
+.section-title{font-size:19px;margin:0 0 17px}.types{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.type{border:1px solid var(--line);background:#142137;color:var(--text);border-radius:16px;padding:20px 15px;text-align:right;cursor:pointer;transition:.2s;min-height:125px}
+.type:hover,.type.active{border-color:var(--blue);background:#1a3150;transform:translateY(-2px)}.type .ico{font-size:23px}.type strong{display:block;margin:12px 0 5px;font-size:17px}.type small{color:var(--muted);font-size:12px}
+.actions{display:flex;align-items:center;gap:12px;margin-top:20px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:14px 22px;font-weight:bold;font-size:15px;cursor:pointer;background:linear-gradient(100deg,#4b8ff3,#4b75dd);color:white}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.secondary{background:#22334d;color:#dbe8fb}.note{font-size:12px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.stat{background:#0e1929;border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}.stat b{display:block;font-size:22px;color:var(--cyan)}.stat span{font-size:11px;color:var(--muted)}
+.hidden{display:none!important}.quiz-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px}.pill{background:#203450;border:1px solid #355174;border-radius:30px;padding:8px 13px;font-size:13px}.timer{color:var(--cyan);font-weight:bold;font-variant-numeric:tabular-nums}.progress{height:7px;background:#25354c;border-radius:10px;overflow:hidden;margin:16px 0 25px}.progress div{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:width .25s}
+.qtext{font-size:22px;line-height:1.7;margin:0 0 20px}.choices{display:grid;gap:11px}.choice{width:100%;text-align:right;background:#142137;color:var(--text);border:1px solid var(--line);border-radius:13px;padding:15px;cursor:pointer;font-size:15px}.choice:hover{border-color:var(--blue)}.choice.selected{border-color:var(--blue);background:#1b3454}.quiz-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:22px}.result{text-align:center}.score{font-size:60px;font-weight:900;color:var(--cyan);margin:15px}.review{text-align:right;margin-top:25px}.review-item{border-top:1px solid var(--line);padding:16px 0;line-height:1.8}.correct{color:var(--green)}.wrong{color:var(--red)}footer{text-align:center;color:#6f819b;font-size:12px;margin-top:30px}
+@media(max-width:650px){.top{margin-bottom:35px}.types{grid-template-columns:1fr}.type{min-height:0;display:flex;align-items:center;gap:14px}.type strong{margin:0 0 5px}.type .ico{font-size:27px}.panel{padding:18px}.stats{gap:7px}.stat{padding:11px 5px}.stat b{font-size:19px}.qtext{font-size:19px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="logo">قدرات <span>PLUS</span></div><div class="tag">منصة تدريبية للقدرات العامة</div></header>
+<section class="hero" id="hero"><div class="eyebrow">ابدأ رحلتك نحو الدرجة الأعلى</div><h1>تدرّب بذكاء مع <em>قدرات بلس</em></h1><p>اختبارات تدريبية تساعدك على تطوير مهاراتك في القسمين الكمي واللفظي، مع تصحيح فوري ونتيجة واضحة بعد كل اختبار.</p></section>
+<main>
+<section class="panel" id="home">
+<h2 class="section-title">اختر نوع الاختبار</h2>
+<div class="types">
+<button class="type active" data-kind="شامل"><div class="ico">✦</div><div><strong>اختبار شامل</strong><small>كمي ولفظي في اختبار واحد</small></div></button>
+<button class="type" data-kind="كمي"><div class="ico">∑</div><div><strong>اختبار كمي</strong><small>رياضيات، نسب، ومسائل</small></div></button>
+<button class="type" data-kind="لفظي"><div class="ico">أ</div><div><strong>اختبار لفظي</strong><small>مفردات، فهم، وعلاقات</small></div></button>
+</div>
+<div class="stats"><div class="stat"><b id="count">20</b><span>سؤال تدريبي</span></div><div class="stat"><b>20</b><span>دقيقة للاختبار</span></div><div class="stat"><b>فوري</b><span>تصحيح النتيجة</span></div></div>
+<div class="actions"><button class="btn" id="start">ابدأ الاختبار</button><span class="note">يمكنك إنهاء الاختبار في أي وقت.</span></div>
+</section>
+<section class="panel hidden" id="quiz">
+<div class="quiz-head"><span class="pill" id="kindLabel">اختبار شامل</span><span class="pill">السؤال <b id="number">1</b> من <b id="total">20</b></span><span class="pill timer" id="timer">20:00</span></div>
+<div class="progress"><div id="bar"></div></div>
+<h2 class="qtext" id="question"></h2><div class="choices" id="choices"></div>
+<div class="quiz-foot"><button class="btn secondary" id="prev">السابق</button><button class="btn" id="next">التالي</button></div>
+</section>
+<section class="panel hidden" id="results"><div class="result"><div class="eyebrow">اكتمل الاختبار</div><h2>نتيجتك في قدرات بلس</h2><div class="score" id="score">0%</div><p id="summary" class="note"></p><button class="btn" id="again">اختبار جديد</button></div><div class="review"><h3>مراجعة الإجابات</h3><div id="review"></div></div></section>
+</main>
+<footer>قدرات بلس © <span id="year"></span> — منصة تدريبية مستقلة</footer>
+</div>
+<script>
+const bank=[
+{t:"كمي",q:"إذا كان ٣س = ٢١، فما قيمة س؟",c:["٥","٦","٧","٨"],a:2,e:"نقسم الطرفين على ٣، فتكون س = ٧."},
+{t:"كمي",q:"ما ناتج ٢٥٪ من ٢٠٠؟",c:["٢٥","٤٠","٥٠","٧٥"],a:2,e:"ربع ٢٠٠ يساوي ٥٠."},
+{t:"كمي",q:"متوسط الأعداد ٤، ٦، ٨ يساوي:",c:["٥","٦","٧","٨"],a:1,e:"مجموعها ١٨، نقسم على ٣ فيكون المتوسط ٦."},
+{t:"كمي",q:"إذا كان محيط مربع ٢٤ سم، فما طول ضلعه؟",c:["٤ سم","٥ سم","٦ سم","٨ سم"],a:2,e:"طول الضلع = المحيط ÷ ٤ = ٦ سم."},
+{t:"كمي",q:"ما العدد التالي في النمط: ٢، ٤، ٨، ١٦، ؟",c:["٢٠","٢٤","٣٠","٣٢"],a:3,e:"كل عدد يساوي ضعف العدد السابق."},
+{t:"كمي",q:"اشترى شخص سلعة بـ٨٠ ريالًا، وخصم ١٠٪. كم أصبح سعرها؟",c:["٧٠","٧٢","٦٨","٦٠"],a:1,e:"قيمة الخصم ٨ ريالات، والسعر بعد الخصم ٧٢."},
+{t:"كمي",q:"إذا قطع قطار ١٢٠ كم في ساعتين، فما سرعته المتوسطة؟",c:["٤٠ كم/س","٥٠ كم/س","٦٠ كم/س","٨٠ كم/س"],a:2,e:"السرعة = المسافة ÷ الزمن = ٦٠ كم/س."},
+{t:"كمي",q:"ما مساحة مستطيل طوله ٩ سم وعرضه ٤ سم؟",c:["١٣","٢٦","٣٦","٤٠"],a:2,e:"المساحة = الطول × العرض = ٣٦ سم²."},
+{t:"كمي",q:"ما قيمة ٣² + ٤²؟",c:["١٢","٢٥","٤٩","٧"],a:1,e:"٩ + ١٦ = ٢٥."},
+{t:"كمي",q:"نسبة ٢ إلى ٥ تساوي كم بالمئة؟",c:["٢٠٪","٣٠٪","٤٠٪","٥٠٪"],a:2,e:"٢ ÷ ٥ = ٠٫٤ أي ٤٠٪."},
+{t:"لفظي",q:"مرادف كلمة «شاسع» هو:",c:["ضيق","واسع","قصير","قريب"],a:1,e:"شاسع تعني واسع أو فسيح."},
+{t:"لفظي",q:"مضاد كلمة «نادر» هو:",c:["قليل","غريب","شائع","ثمين"],a:2,e:"مضاد نادر هو شائع أو منتشر."},
+{t:"لفظي",q:"العلاقة بين «طبيب : مستشفى» تشبه العلاقة بين:",c:["معلم : مدرسة","كتاب : قلم","باب : مفتاح","مطر : سحاب"],a:0,e:"الطبيب يعمل في المستشفى، والمعلم يعمل في المدرسة."},
+{t:"لفظي",q:"أكمل: من جدّ وجد، ومن زرع ...",c:["حصد","سافر","نام","تأخر"],a:0,e:"من زرع حصد؛ أي أن الاجتهاد يؤدي إلى النتيجة."},
+{t:"لفظي",q:"مرادف كلمة «يتأمل» هو:",c:["يتسرع","يتفكر","يتجاهل","يتراجع"],a:1,e:"يتأمل تعني يتفكر ويتدبر."},
+{t:"لفظي",q:"أي الكلمات لا تنتمي للمجموعة؟",c:["تفاح","موز","جزر","عنب"],a:2,e:"الجزر من الخضروات، والبقية فواكه."},
+{t:"لفظي",q:"العلاقة بين «قلم : كتابة» تشبه:",c:["مفتاح : فتح","ماء : عطش","شمس : ليل","باب : منزل"],a:0,e:"القلم أداة للكتابة، والمفتاح أداة للفتح."},
+{t:"لفظي",q:"مضاد كلمة «التواضع» هو:",c:["الكرم","الغرور","الهدوء","الصبر"],a:1,e:"مضاد التواضع هو الغرور أو التكبر."},
+{t:"لفظي",q:"اختر الكلمة الصحيحة: «المؤمن ... بعهده»",c:["مخلّ","موفٍ","متردد","غافل"],a:1,e:"الصواب: المؤمن موفٍ بعهده."},
+{t:"لفظي",q:"ما الفكرة الأقرب لعبارة «الوقت كالسيف إن لم تقطعه قطعك»؟",c:["أهمية السفر","إدارة الوقت","قوة السيف","طلب الراحة"],a:1,e:"المقولة تحث على استثمار الوقت وعدم إضاعته."}
+];
+let kind="شامل",questions=[],answers={},index=0,remaining=1200,tick=null;
+const $=id=>document.getElementById(id);
+document.querySelectorAll(".type").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".type").forEach(x=>x.classList.remove("active"));b.classList.add("active");kind=b.dataset.kind;$("count").textContent=kind==="شامل"?20:10;}));
+function show(id){["home","quiz","results"].forEach(x=>$(x).classList.toggle("hidden",x!==id));$("hero").classList.toggle("hidden",id!=="home");}
+function start(){questions=bank.filter(q=>kind==="شامل"||q.t===kind);answers={};index=0;remaining=1200;$("kindLabel").textContent="اختبار "+kind;$("total").textContent=questions.length;show("quiz");render();clearInterval(tick);tick=setInterval(()=>{remaining--;$("timer").textContent=Math.floor(remaining/60)+":"+String(remaining%60).padStart(2,"0");if(remaining<=0)finish();},1000);}
+function render(){let q=questions[index];$("number").textContent=index+1;$("question").textContent=q.q;$("bar").style.width=((index+1)/questions.length*100)+"%";$("choices").innerHTML="";q.c.forEach((c,i)=>{let b=document.createElement("button");b.className="choice"+(answers[index]===i?" selected":"");b.textContent=["أ","ب","ج","د"][i]+" — "+c;b.onclick=()=>{answers[index]=i;render();};$("choices").appendChild(b);});$("prev").disabled=index===0;$("next").textContent=index===questions.length-1?"إنهاء الاختبار":"التالي";}
+function finish(){clearInterval(tick);let correct=0;questions.forEach((q,i)=>{if(answers[i]===q.a)correct++;});let pct=Math.round(correct/questions.length*100);$("score").textContent=pct+"%";$("summary").textContent=`أجبت إجابة صحيحة عن ${correct} من أصل ${questions.length} سؤالًا.`;$("review").innerHTML="";questions.forEach((q,i)=>{let ok=answers[i]===q.a;let d=document.createElement("div");d.className="review-item";d.innerHTML=`<b>${i+1}. ${q.q}</b><br><span class="${ok?"correct":"wrong"}">${ok?"إجابة صحيحة":"إجابة غير صحيحة"}</span><br>الإجابة الصحيحة: ${["أ","ب","ج","د"][q.a]} — ${q.c[q.a]}<br><small>${q.e}</small>`;$("review").appendChild(d);});show("results");}
+$("start").onclick=start;$("prev").onclick=()=>{if(index>0){index--;render();}};$("next").onclick=()=>{if(index<questions.length-1){index++;render();}else finish();};$("again").onclick=()=>show("home");$("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
